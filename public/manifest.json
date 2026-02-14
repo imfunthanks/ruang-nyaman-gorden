@@ -1,0 +1,16 @@
+{
+  "name": "Ruang Nyaman Gorden",
+  "short_name": "Ruang Nyaman",
+  "description": "Satu Gorden Bisa Mengubah Suasana Rumah",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F9F7F2",
+  "theme_color": "#8C7B6C",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
